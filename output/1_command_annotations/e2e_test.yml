@@ -1,0 +1,17 @@
+conversations:
+- original_test_case: e2e_tests\e2e_test.yml::XDVRzw7GWawlmlScAAAN
+  steps:
+  - user: /session_start
+  - user: 切换用户1003
+    llm_commands:
+    - set slot user_id 1003
+    - start flow switch_user_id
+  - utter: utter_ask_continue_conversation
+  - user: 帮我看下订单
+    llm_commands:
+    - start flow query_order_detail
+    - set slot order_id 1003
+  - bot: 请选择订单
+  - user: /SetSlots(order_id=ordc2398176be9948b8)
+  - bot: "- [待发货]**订单ID**：ordc2398176be9948b8\n  - 创建时间：2026-04-14 14:54:00\n  - 支付时间：2026-04-14 15:08:41\n- **订单明细**：\n  - 有机蔬菜套餐 × 1 |                 39.90-39.03=0.87\n  - 婴儿辅食机 × 1 |                 159.00-119.48=39.52\n  - 女士手提包 × 1 |                 259.00-75.39=183.61\n  - **合计**：457.9-233.89999999999998=224.0\n- **收货信息**：\n  - 收货人：叶帅\n  - 联系电话：13689252008\n  - 收货地址：青海省                果洛藏族自治州                达日县                淮安街g座"
+  - utter: utter_ask_continue_conversation

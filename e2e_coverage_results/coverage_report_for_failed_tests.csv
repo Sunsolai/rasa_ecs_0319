@@ -1,0 +1,10 @@
+Flow Name,Coverage,Num Steps,Missing Steps,Line Numbers for Missing Steps
+data\flows\flow_logistics.yml::查询支持的快递公司,0.0,1,1,[7-9]
+data\flows\flow_logistics.yml::查询进行中订单的物流信息,100.0,2,0,[]
+data\flows\flow_logistics.yml::投诉物流,0.0,6,6,"[32-36, 50-51, 46-47, 39-129, 43-45, 37-38]"
+data\flows\flow_order.yml::切换账号,0.0,1,1,[9-14]
+data\flows\flow_order.yml::查询订单详情,0.0,2,2,"[25-26, 21-30]"
+data\flows\flow_order.yml::修改订单收货信息,69.23076923076923,13,4,"[99-100, 93-104, 83-92, 51-82]"
+data\flows\flow_order.yml::取消订单,75.0,4,1,[123-124]
+data\flows\flow_postsale.yml::售后处理,0.0,7,7,"[36-38, 11-15, 42-47, 18-22, 30-41, 16-17, 23-29]"
+Total,38.89%,36,22,

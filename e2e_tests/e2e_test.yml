@@ -1,0 +1,117 @@
+test_cases:
+  - test_case: BCLLpvaWw2_Vh2DoAAAB
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "查看物流"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ord9564b34dd634471d)"
+    - bot: "- **订单ID**：ord9564b34dd634471d\n  - 冷冻牛排套餐 × 2\n- **物流ID**：lgt49f14a4ab22b4b56\n- **物流信息**：\n  - 2026-04-20 03:54:17 河北省廊坊市大城县 已揽收\n  - 2026-04-20 04:29:18 离开 河北省廊坊市大城县，发往 湖南省株洲市\n  - 2026-04-20 09:02:47 到达 湖南省株洲市\n  - 2026-04-20 09:14:19 离开 湖南省株洲市，发往 香港特别行政区深水埗区\n  - 2026-04-20 13:17:14 到达 香港特别行政区深水埗区\n  - 2026-04-20 13:53:29 离开 香港特别行政区深水埗区，发往 吉林省长春市\n  - 2026-04-20 18:27:35 到达 吉林省长春市德惠市"
+    - utter: utter_ask_continue_conversation
+
+  - test_case: zjKU6B45kW6w39U8AAAD
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "我要投诉"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=orda21ff95c71234609)"
+    - bot: "- **订单ID**：orda21ff95c71234609\n  - 进口巧克力礼盒 × 1\n- **物流ID**：lgt2dcae6022b3a4675\n- **物流信息**：\n  - 2026-04-16 12:10:50 广西壮族自治区桂林市阳朔县 已揽收\n  - 2026-04-16 12:25:39 离开 广西壮族自治区桂林市阳朔县，发往 湖北省宜昌市\n  - 2026-04-16 17:29:21 到达 湖北省宜昌市\n  - 2026-04-16 17:54:57 离开 湖北省宜昌市，发往 青海省果洛藏族自治州\n  - 2026-04-16 20:34:03 到达 青海省果洛藏族自治州达日县\n  - 2026-04-16 21:27:35 青海省果洛藏族自治州达日县淮安街g座 王浩15826304279 派送中\n  - 2026-04-16 23:07:37 青海省果洛藏族自治州达日县淮安街g座 已签收"
+    - bot: "请选择要反馈的问题："
+    - user: "/SetSlots(logistics_complaint=货不对板)"
+    - bot: "您的投诉已经收到，我们会尽快处理。"
+    - utter: utter_ask_continue_conversation
+
+  - test_case: HKcTzxTODVQubsR_AAAF
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "取消订单"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ord41b6eb5dec814d66)"
+    - bot: "- [待发货]**订单ID**：ord41b6eb5dec814d66\n  - 创建时间：2026-04-18 05:05:22\n  - 支付时间：2026-04-18 05:05:46\n- **订单明细**：\n  - 智能手机X1 × 1 |                 2999.00-2682.70=316.30\n  - **合计**：2999.0-2682.7=316.3\n- **收货信息**：\n  - 收货人：刘桂花\n  - 联系电话：18285074755\n  - 收货地址：吉林省                长春市                德惠市                潜江路z座"
+    - utter: utter_ask_if_cancel_order
+    - user: "/SetSlots(if_cancel_order=true)"
+    - bot: "订单已取消，退款金额将在24小时内返还您的账户"
+    - utter: utter_ask_continue_conversation
+
+  - test_case: TUbg5ZQfWFdyNgwoAAAH
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "帮我看下物流"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ord8af4913b55da4078)"
+    - bot: "- **订单ID**：ord8af4913b55da4078\n  - 烹饪食谱 × 2\n- **物流ID**：lgt18a126a1a1574137\n- **物流信息**：\n  - 2026-04-11 15:23:08 江西省萍乡市安源区 已揽收\n  - 2026-04-11 15:51:33 离开 江西省萍乡市安源区，发往 福建省龙岩市\n  - 2026-04-11 16:41:14 到达 福建省龙岩市\n  - 2026-04-11 17:36:38 离开 福建省龙岩市，发往 青海省果洛藏族自治州"
+    - utter: utter_ask_continue_conversation
+    - user: "我要修改地址"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ord8af4913b55da4078)"
+    - bot: "- [已发货]**订单ID**：ord8af4913b55da4078\n  - 创建时间：2026-04-11 08:00:59\n  - 支付时间：2026-04-11 08:12:46\n- **订单明细**：\n  - 烹饪食谱 × 2 |                 110.00-47.55=62.45\n  - **合计**：110.0-47.55=62.45\n- **收货信息**：\n  - 收货人：叶帅\n  - 联系电话：13689252008\n  - 收货地址：青海省                果洛藏族自治州                达日县                淮安街g座\n- **最近物流信息**：\n  - 2026-04-11 17:36:38 离开 福建省龙岩市，发往 青海省果洛藏族自治州"
+    - bot: "请选择现有的收货信息，或修改并新建收货信息"
+    - user: "/SetSlots(receive_id=rec82cc3f676fa845ed)"
+    - bot: "- 收货人姓名：黄萍\n- 联系电话：18573592042\n- 收货省份：河南省\n- 收货城市：洛阳市\n- 收货城区：嵩县\n- 收货地址：六安街V座"
+    - bot: "是否确认修改？"
+    - user: "/SetSlots(set_receive_info=true)"
+    - bot: "订单收货信息已修改"
+    - utter: utter_ask_continue_conversation
+
+  - test_case: Wd3GPMoJJg3bpoDNAAAJ
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "我的快递到哪儿了"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ord8af4913b55da4078)"
+    - bot: "- **订单ID**：ord8af4913b55da4078\n  - 烹饪食谱 × 2\n- **物流ID**：lgt18a126a1a1574137\n- **物流信息**：\n  - 2026-04-11 15:23:08 江西省萍乡市安源区 已揽收\n  - 2026-04-11 15:51:33 离开 江西省萍乡市安源区，发往 福建省龙岩市\n  - 2026-04-11 16:41:14 到达 福建省龙岩市\n  - 2026-04-11 17:36:38 离开 福建省龙岩市，发往 青海省果洛藏族自治州"
+    - utter: utter_ask_continue_conversation
+    - user: "我要投诉"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ord740d4ad8af7f4b9a)"
+    - bot: "- **订单ID**：ord740d4ad8af7f4b9a\n  - 外语词典 × 2\n- **物流ID**：lgt04a9fc1ea809484d\n- **物流信息**：\n  - 2026-04-14 12:31:56 湖南省永州市宁远县 已揽收\n  - 2026-04-14 12:41:07 离开 湖南省永州市宁远县，发往 湖北省武汉市\n  - 2026-04-14 15:04:47 到达 湖北省武汉市\n  - 2026-04-14 15:07:25 离开 湖北省武汉市，发往 内蒙古自治区乌兰察布市\n  - 2026-04-14 16:53:41 到达 内蒙古自治区乌兰察布市\n  - 2026-04-14 17:02:10 离开 内蒙古自治区乌兰察布市，发往 安徽省芜湖市\n  - 2026-04-14 21:12:04 到达 安徽省芜湖市\n  - 2026-04-14 21:12:24 离开 安徽省芜湖市，发往 吉林省长春市\n  - 2026-04-14 23:21:26 到达 吉林省长春市德惠市\n  - 2026-04-15 02:21:05 吉林省长春市德惠市潜江路z座 林雪18555994093 派送中\n  - 2026-04-15 03:36:51 吉林省长春市德惠市潜江路z座 已签收"
+    - bot: "请选择要反馈的问题："
+    - user: "/SetSlots(logistics_complaint=虚假签收)"
+    - bot: "您的投诉已经收到，我们会尽快处理。"
+    - utter: utter_ask_continue_conversation
+
+  - test_case: YDpjOE7jX7A_QOmjAAAL
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "有哪些快递啊"
+    - bot: "支持的快递有:\n- 中通\n- 圆通\n- 申通\n- 邮政\n- 韵达\n- 顺丰"
+    - utter: utter_ask_continue_conversation
+
+  - test_case: XDVRzw7GWawlmlScAAAN
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "帮我看下订单"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ordc2398176be9948b8)"
+    - bot: "- [待发货]**订单ID**：ordc2398176be9948b8\n  - 创建时间：2026-04-14 14:54:00\n  - 支付时间：2026-04-14 15:08:41\n- **订单明细**：\n  - 有机蔬菜套餐 × 1 |                 39.90-39.03=0.87\n  - 婴儿辅食机 × 1 |                 159.00-119.48=39.52\n  - 女士手提包 × 1 |                 259.00-75.39=183.61\n  - **合计**：457.9-233.89999999999998=224.0\n- **收货信息**：\n  - 收货人：叶帅\n  - 联系电话：13689252008\n  - 收货地址：青海省                果洛藏族自治州                达日县                淮安街g座"
+    - utter: utter_ask_continue_conversation
+
+  - test_case: JWVn0RlthK9EODWdAAAP
+    steps:
+    - user: "/session_start"
+    - user: "切换用户1003"
+    - utter: utter_ask_continue_conversation
+    - user: "帮我改下收货地址"
+    - bot: "请选择订单"
+    - user: "/SetSlots(order_id=ord0f3e0bdd38c2440e)"
+    - bot: "- [待支付]**订单ID**：ord0f3e0bdd38c2440e\n  - 创建时间：2026-04-21 11:16:44\n- **订单明细**：\n  - 书桌 × 1 |                 499.00-426.59=72.41\n  - **合计**：499.0-426.59=72.41\n- **收货信息**：\n  - 收货人：黄萍\n  - 联系电话：18573592042\n  - 收货地址：河南省                洛阳市                嵩县                六安街V座"
+    - bot: "请选择现有的收货信息，或修改并新建收货信息"
+    - user: "/SetSlots(receive_id=rec14b31eaca37d4584)"
+    - bot: "- 收货人姓名：刘桂花\n- 联系电话：18285074755\n- 收货省份：吉林省\n- 收货城市：长春市\n- 收货城区：德惠市\n- 收货地址：潜江路z座"
+    - bot: "是否确认修改？"
+    - user: "/SetSlots(set_receive_info=true)"
+    - bot: "订单收货信息已修改"
+    - utter: utter_ask_continue_conversation

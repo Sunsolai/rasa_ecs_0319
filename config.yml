@@ -1,0 +1,34 @@
+recipe: default.v1
+assistant_id: camel-ketchup
+language: zh
+pipeline:
+# - name: CompactLLMCommandGenerator
+- name: SearchReadyLLMCommandGenerator
+  llm:
+    # model_group: gpt
+    model_group: qwen
+    # model_group: qwen3_8b
+  flow_retrieval:
+    active: false # 禁用流程检索
+
+policies:
+- name: FlowPolicy
+- name: EnterpriseSearchPolicy
+  llm:
+    model_group: qwen
+  embeddings:
+    model_group: embedding_models
+  vector_store:
+    type: "addons.information_retrieval.GraphRAG"
+
+
+#  - name: IntentlessPolicy
+#  llm:
+#    model_group: openai-gpt-4o
+#  embeddings:
+#    model_group: openai-embeddings
+
+
+
+
+

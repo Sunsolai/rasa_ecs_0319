@@ -1,0 +1,13 @@
+fixtures: []
+metadata: []
+stub_custom_actions: {}
+test_cases:
+- test_case: YDpjOE7jX7A_QOmjAAAL
+  steps:
+  - user: "/session_start"
+  - user: "切换用户1003"
+  - utter: utter_ask_continue_conversation
+  - user: "有哪些快递啊"
+  - bot: "支持的快递有:\n- 中通\n- 圆通\n- 申通\n- 邮政\n- 韵达\n- 顺丰"
+  - utter: utter_ask_continue_conversation
+
